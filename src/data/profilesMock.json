@@ -1,0 +1,5 @@
+[
+{"id":"a7a75135-78b6-4848-ad84-b50f03f326fb","role":"sys_admin","company_id":"4ab37b7b-dff1-4ee5-9920-0281e0c6468a","name":"Roee Bina Admin"},
+  {"id":"deedf7af-6126-4604-99e7-981296a3a472","role":"company_manager","company_id":"7ea4c4ed-15d9-4515-b937-615dabd2a686","name":"Daniella"},
+  {"id":"e373b4cd-08b1-46c2-ae45-5a96fbd26566","role":"company_manager","company_id":"58b0d97d-c5ff-47b0-a549-4e11a8bac0ca","name":"Placeholder manager (Navy)"}
+]
